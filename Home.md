@@ -1,5 +1,5 @@
 Welcome to the Contable wiki!
 
-HOJA1<Archivo>
+HOJA1 <Archivo>
 
 
